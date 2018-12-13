@@ -1,1 +1,1 @@
-Welcome to the chrome-extension wiki !
+Welcome to the chr0me-extension wiki !
